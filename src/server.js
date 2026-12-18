@@ -20,6 +20,7 @@ const allowedOrigins = [
   process.env.FRONTEND_URL || 'http://localhost:5173',
   'https://soulcheck.ng',
   'https://www.soulcheck.ng',
+  'https://soulcheck-ng.vercel.app'
 ];
 
 app.use(
